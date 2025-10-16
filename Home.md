@@ -12,4 +12,4 @@
 
 > qwerty 
 
-[Click here for function details](url)
+[Click here for function details](https://github.com/niteesh342692/wikidemo/wiki/Function-Details)
