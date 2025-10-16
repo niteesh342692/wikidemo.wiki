@@ -17,3 +17,5 @@ Prints the product of a and b
 Prints the quotient of dividing a by b, if b ≠ 0
 
 If b = 0, then, None will be printed
+
+[Take me to Homepage](https://github.com/niteesh342692/wikidemo/wiki)
