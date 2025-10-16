@@ -13,3 +13,5 @@
 > qwerty 
 
 [Click here for function details](https://github.com/niteesh342692/wikidemo/wiki/Function-Details)
+
+Access add function directly: [Click Here](https://github.com/niteesh342692/wikidemo/wiki/Function-Details#adda-b)
